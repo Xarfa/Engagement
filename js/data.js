@@ -91,7 +91,7 @@ window.SITE = {
       location: { en: "Online", de: "Online" },
       coverVersion: "20261231c",
       logos: {
-        card: { file: "logo-wff.png", alt: "World Food Forum", w: 34, top: 7.7 },
+        card: { file: "logo-wff.svg", alt: "World Food Forum", w: 34, top: 9.2 },
         hero: [
           { file: "logo-unv.png", alt: "UN Volunteers", w: 80 }
         ]
