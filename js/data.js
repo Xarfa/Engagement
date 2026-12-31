@@ -89,9 +89,9 @@ window.SITE = {
       category: "Volunteer",
       date: "2026-11-16",
       location: { en: "Online", de: "Online" },
-      coverVersion: "20261231b",
+      coverVersion: "20261231c",
       logos: {
-        card: { file: "logo-wff.png", alt: "World Food Forum", w: 34, top: 5 },
+        card: { file: "logo-wff.png", alt: "World Food Forum", w: 34, top: 7.7 },
         hero: [
           { file: "logo-unv.png", alt: "UN Volunteers", w: 80 }
         ]
@@ -103,8 +103,9 @@ window.SITE = {
         { file: "fig-4.jpg", at: 5, ratio: "1400/989", privacy: true, center: true, en: "Certificate of Appreciation from UN Volunteers, dated 30 December 2026.", de: "Anerkennungsurkunde von UN Volunteers, datiert auf den 30. Dezember 2026." }
       ],
       en: {
-        title: "Online Volunteer for WFF Youth Voices — International Year of the Woman Farmer",
-        cardTitle: "Online Volunteer for\nWFF Youth Voices",
+        title: "Online Volunteer for World Food Forum Youth Voices — International Year of the Woman Farmer",
+        cardTitle: "Online Volunteer for\nWORLD FOOD FORUM\nYouth Voices",
+        cardTitleMax: "13.2em",
         summary: "Coordinating Group 25’s four-week digital campaign for the International Year of the Woman Farmer — 12 active volunteers, 137 posts and a new university storytelling project.",
         body: [
           "In 2026, the International Year of the Woman Farmer and the International Year of Volunteers brought youth digital advocacy into focus. Through the World Food Forum (WFF) Youth Initiative and UN Volunteers, I served as an Online Volunteer with FAO CHN and coordinator of Group 25 for the WFF Youth Voices campaign in China. Our four-week assignment began on 16 November 2026.",
@@ -116,8 +117,9 @@ window.SITE = {
         quote: { text: "A campaign post can attract attention, but interviews give people the time and context to explain their experiences more fully in their own words.", by: "What the assignment taught me" }
       },
       de: {
-        title: "Online-Freiwilliger für WFF Youth Voices — Internationales Jahr der Bäuerinnen",
-        cardTitle: "Online-Freiwilliger für\nWFF Youth Voices",
+        title: "Online-Freiwilliger für World Food Forum Youth Voices — Internationales Jahr der Bäuerinnen",
+        cardTitle: "Online-Freiwilliger für\nWORLD FOOD FORUM\nYouth Voices",
+        cardTitleMax: "13.2em",
         summary: "Koordination der vierwöchigen digitalen Kampagne von Gruppe 25 für das Internationale Jahr der Bäuerinnen — 12 aktive Freiwillige, 137 Beiträge und ein neues universitäres Erzählprojekt.",
         body: [
           "2026 rückten das Internationale Jahr der Bäuerinnen und das Internationale Jahr der Freiwilligen die digitale Jugendadvokazie in den Mittelpunkt. Über die World Food Forum (WFF) Youth Initiative und UN Volunteers war ich als Online-Freiwilliger bei FAO CHN und Koordinator von Gruppe 25 für die WFF-Youth-Voices-Kampagne in China tätig. Unser vierwöchiger Einsatz begann am 16. November 2026.",
