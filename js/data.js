@@ -85,6 +85,51 @@ window.SITE = {
 
   stories: [
     {
+      slug: "wff-youth-voices",
+      category: "Volunteer",
+      date: "2026-11-16",
+      location: { en: "Online", de: "Online" },
+      logos: {
+        card: { file: "logo-wff.png", alt: "World Food Forum", w: 34, top: 5 },
+        hero: [
+          { file: "logo-unv.png", alt: "UN Volunteers", w: 80 }
+        ]
+      },
+      figures: [
+        { file: "fig-1.jpg", at: 1, ratio: "1000/491", en: "The official WFF, Global Youth Action and UN Volunteers channels.", de: "Die offiziellen Kanäle von WFF, Global Youth Action und UN Volunteers." },
+        { file: "fig-2.jpg", at: 2, ratio: "1000/491", en: "The online Q&A with Chattalie Jayatilaka (UNV).", de: "Die Online-Fragerunde mit Chattalie Jayatilaka (UNV)." },
+        { file: "fig-3.jpg", at: 3, ratio: "1000/433", en: "The Global Youth Action Initiative framework, from awareness to local action.", de: "Der Rahmen der Global Youth Action Initiative — von Bewusstsein bis lokalem Handeln." },
+        { file: "fig-4.jpg", at: 5, ratio: "1400/989", privacy: true, center: true, en: "Certificate of Appreciation from UN Volunteers, dated 30 December 2026.", de: "Anerkennungsurkunde von UN Volunteers, datiert auf den 30. Dezember 2026." }
+      ],
+      en: {
+        title: "Online Volunteer for WFF Youth Voices — International Year of the Woman Farmer",
+        cardTitle: "Online Volunteer for\nWFF Youth Voices",
+        summary: "Coordinating Group 25’s four-week digital campaign for the International Year of the Woman Farmer — 12 active volunteers, 137 posts and a new university storytelling project.",
+        body: [
+          "In 2026, the International Year of the Woman Farmer and the International Year of Volunteers brought youth digital advocacy into focus. Through the World Food Forum (WFF) Youth Initiative and UN Volunteers, I served as an Online Volunteer with FAO CHN and coordinator of Group 25 for the WFF Youth Voices campaign in China. Our four-week assignment began on 16 November 2026.",
+          "I supported 13 Outreach Support Volunteers, organised weekly publishing plans, checked posts against the campaign guidelines, and kept our monitoring records up to date. Twelve volunteers actively participated, and all twelve published in each of the four campaign weeks. Across Xiaohongshu, X, Instagram and Douyin, Group 25 published 137 posts: 45 in Week 1, 32 in Week 2, 34 in Week 3 and 26 in Week 4.",
+          "The weekly themes moved from celebrating the two international years to women in agrifood systems and the WFF Impact Screening Toolkit, then to youth recommendations on gender gaps in agrifood science, technology and innovation, and finally to young women's leadership and the WFF Youth Initiative. Most content appeared as Chinese-language image carousels on Xiaohongshu, making international campaign materials easier for domestic audiences to read and share.",
+          "Xiaohongshu accounted for 123 of the 137 posts and 2,317 recorded engagements. Instagram and Douyin each supported one post, while 12 posts were published on X. Across the group, we recorded 2,392 engagements where platform data were available; these figures are not unique reach, impressions or views. The monitoring work taught me to separate evidence from assumptions, flag unavailable metrics and document digital advocacy responsibly.",
+          "The campaign also grew into a local storytelling project. Inspired by the opportunity, I approached Nanjing Agricultural University's International Office and Information Center and worked with them on two interview episodes for “Her Field” (她耕), a project documenting women in agricultural research. I served as proposal lead and speaker liaison for Professor Cheng Yanfen, helping to coordinate interview topics, schedules, consent and production. The experience showed me how a four-week online assignment can lead to sustained, university-based communication."
+        ],
+        quote: { text: "A campaign post can attract attention, but interviews give people the time and context to explain their experiences more fully in their own words.", by: "What the assignment taught me" }
+      },
+      de: {
+        title: "Online-Freiwilliger für WFF Youth Voices — Internationales Jahr der Bäuerinnen",
+        cardTitle: "Online-Freiwilliger für\nWFF Youth Voices",
+        summary: "Koordination der vierwöchigen digitalen Kampagne von Gruppe 25 für das Internationale Jahr der Bäuerinnen — 12 aktive Freiwillige, 137 Beiträge und ein neues universitäres Erzählprojekt.",
+        body: [
+          "2026 rückten das Internationale Jahr der Bäuerinnen und das Internationale Jahr der Freiwilligen die digitale Jugendadvokazie in den Mittelpunkt. Über die World Food Forum (WFF) Youth Initiative und UN Volunteers war ich als Online-Freiwilliger bei FAO CHN und Koordinator von Gruppe 25 für die WFF-Youth-Voices-Kampagne in China tätig. Unser vierwöchiger Einsatz begann am 16. November 2026.",
+          "Ich unterstützte 13 Outreach-Support-Freiwillige, organisierte wöchentliche Veröffentlichungspläne, prüfte Beiträge anhand der Kampagnenrichtlinien und hielt unsere Monitoring-Aufzeichnungen aktuell. Zwölf Freiwillige beteiligten sich aktiv, und alle zwölf veröffentlichten in jeder der vier Kampagnenwochen. Über Xiaohongshu, X, Instagram und Douyin veröffentlichte Gruppe 25 insgesamt 137 Beiträge: 45 in Woche 1, 32 in Woche 2, 34 in Woche 3 und 26 in Woche 4.",
+          "Die wöchentlichen Themen reichten von der Würdigung der beiden internationalen Jahre über Frauen in Agrar- und Ernährungssystemen und das WFF Impact Screening Toolkit bis zu Jugendempfehlungen zu geschlechtsspezifischen Lücken in Agrarwissenschaft, Technologie und Innovation sowie schließlich zur Führung junger Frauen und zur WFF Youth Initiative. Die meisten Inhalte erschienen als chinesischsprachige Bilderkarussells auf Xiaohongshu und machten internationale Kampagnenmaterialien für ein heimisches Publikum leichter les- und teilbar.",
+          "Auf Xiaohongshu erschienen 123 der 137 Beiträge und 2.317 erfasste Interaktionen. Instagram und Douyin trugen jeweils einen Beitrag bei, während 12 Beiträge auf X veröffentlicht wurden. Gruppeweit erfassten wir 2.392 Interaktionen, soweit Plattformdaten verfügbar waren; diese Zahlen sind keine eindeutige Reichweite, keine Impressionen und keine Aufrufe. Die Monitoring-Arbeit lehrte mich, Belege von Annahmen zu trennen, fehlende Kennzahlen zu kennzeichnen und digitale Advokazie verantwortungsvoll zu dokumentieren.",
+          "Aus der Kampagne erwuchs außerdem ein lokales Erzählprojekt. Angeregt durch die Gelegenheit wandte ich mich an das International Office und das Information Center der Nanjing Agricultural University und arbeitete mit ihnen an zwei Interviewfolgen für „Her Field“ (她耕), ein Projekt über Frauen in der Agrarforschung. Ich war als Proposal Lead und Speaker Liaison für Professorin Cheng Yanfen tätig und half bei Interviewthemen, Terminen, Einwilligungen und Produktion. Die Erfahrung zeigte mir, wie ein vierwöchiger Online-Einsatz zu nachhaltiger, universitätsbasierter Kommunikation führen kann."
+        ],
+        quote: { text: "Ein Kampagnenbeitrag kann Aufmerksamkeit erregen, aber Interviews geben Menschen die Zeit und den Kontext, ihre Erfahrungen ausführlicher in ihren eigenen Worten zu erklären.", by: "Was der Einsatz mich lehrte" }
+      }
+    },
+
+    {
       slug: "atox-ai4climate-hackathon",
       category: "Volunteer",
       date: "2026-11-12",
