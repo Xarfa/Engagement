@@ -157,14 +157,15 @@
     var slug = "assets/stories/" + s.slug;
     var L = T(s);
     var cardLogo = s.logos && s.logos.card;
+    var coverQ = s.coverVersion ? "?v=" + encodeURIComponent(s.coverVersion) : "";
     var late = i >= 6; // below the fold: scroll-reveal instead of load-stagger
     return '' +
       '<a class="card' + (late ? ' reveal-sr' : ' reveal') + '" href="' + storyHref(s) + '" style="--i:' + i + '" ' +
         'aria-label="' + esc(L.title) + ' — ' + esc(fmtMonthYear(s.date)) + '">' +
         '<div class="card-photo">' +
           '<img alt="" width="1536" height="1024" loading="lazy" decoding="async" ' +
-            'srcset="' + slug + '/cover-960.jpg 960w, ' + slug + '/cover.jpg 1536w" ' +
-            'sizes="(min-width: 700px) 448px, 92vw" data-cover="' + slug + '/cover-960.jpg">' +
+            'srcset="' + slug + '/cover-960.jpg' + coverQ + ' 960w, ' + slug + '/cover.jpg' + coverQ + ' 1536w" ' +
+            'sizes="(min-width: 700px) 448px, 92vw" data-cover="' + slug + '/cover-960.jpg' + coverQ + '">' +
         "</div>" +
         '<div class="card-scrim" aria-hidden="true"></div>' +
         (cardLogo ? '<img class="card-logo" src="' + slug + '/' + esc(cardLogo.file) +
@@ -619,9 +620,10 @@
 
     var hero = $("#storyHero");
     var heroLogos = (s.logos && s.logos.hero) || [];
+    var coverQ = s.coverVersion ? "?v=" + encodeURIComponent(s.coverVersion) : "";
     hero.innerHTML = '' +
       '<div class="story-hero-media"><img alt="" width="1536" height="1024" ' +
-        'data-cover="assets/stories/' + s.slug + '/cover.jpg" data-alt="' + esc(L.title) + '"></div>' +
+        'data-cover="assets/stories/' + s.slug + '/cover.jpg' + coverQ + '" data-alt="' + esc(L.title) + '"></div>' +
       (heroLogos.length
         ? '<div class="story-hero-logos">' + heroLogos.map(function (lg) {
             /* lg.w = width as % of the column: equal-AREA optical balance across

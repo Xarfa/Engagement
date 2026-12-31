@@ -89,6 +89,7 @@ window.SITE = {
       category: "Volunteer",
       date: "2026-11-16",
       location: { en: "Online", de: "Online" },
+      coverVersion: "20261231b",
       logos: {
         card: { file: "logo-wff.png", alt: "World Food Forum", w: 34, top: 5 },
         hero: [
