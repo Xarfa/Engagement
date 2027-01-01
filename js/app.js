@@ -475,7 +475,7 @@
   function renderBody(s) {
     var L = T(s);
     var ps = L.body || [];
-    var figs = (s.figures || []).filter(function (f) { return !f.hidden; });
+    var figs = s.figures || [];
     var out = [];
     var quoteAt = ps.length > 3 ? 2 : 1;
 
