@@ -91,7 +91,7 @@ window.SITE = {
       location: { en: "Nanjing", de: "Nanjing" },
       coverVersion: "20270101a",
       logos: {
-        card: { file: "logo-herfields.svg", alt: "Nanjing Agricultural University · Her Fields", w: 32, top: 7.9 },
+        card: { file: "logo-herfields.svg", alt: "Nanjing Agricultural University · Her Fields", w: 40, top: 10.5 },
         hero: [
           { file: "logo-herfields.svg", alt: "Nanjing Agricultural University · Her Fields", w: 100 }
         ]
@@ -103,9 +103,9 @@ window.SITE = {
         { file: "fig-4.jpg", at: 4, ratio: "1000/750", en: "The crew at work during the shoot afternoon.", de: "Das Team bei der Arbeit am Nachmittag des Drehs." },
         { file: "fig-5.jpg", at: 4, ratio: "1000/750", en: "Reviewing footage on a laptop between takes.", de: "Durchsicht des Materials auf dem Laptop zwischen den Aufnahmen." },
         { file: "fig-6.jpg", at: 5, ratio: "1000/1334", en: "The edit on my own laptop: the timeline and the preview of the episode.", de: "Der Schnitt auf meinem eigenen Laptop: Timeline und Vorschau der Folge." },
-        { file: "fig-7.jpg", at: 5, ratio: "1000/750", en: "Watching a recorded answer back on the monitor — checking eye line and framing.", de: "Eine aufgezeichnete Antwort am Monitor ansehen — Blicklinie und Bildausschnitt prüfen." },
-        { file: "fig-8.jpg", at: 6, ratio: "1000/750", privacy: true, en: "The crew after the shoot — four of us, one camera and a tripod.", de: "Das Team nach dem Dreh — wir vier, eine Kamera und ein Stativ." },
-        { file: "fig-9.jpg", at: 6, ratio: "1000/750", en: "The director at the desk, laptop open.", de: "Der Regisseur am Schreibtisch, Laptop aufgeschlagen." }
+        { file: "fig-7.jpg", at: 5, ratio: "1000/750", hidden: true, en: "Watching a recorded answer back on the monitor — checking eye line and framing.", de: "Eine aufgezeichnete Antwort am Monitor ansehen — Blicklinie und Bildausschnitt prüfen." },
+        { file: "fig-8.jpg", at: 6, ratio: "1000/750", privacy: true, hidden: true, en: "The crew after the shoot — four of us, one camera and a tripod.", de: "Das Team nach dem Dreh — wir vier, eine Kamera und ein Stativ." },
+        { file: "fig-9.jpg", at: 6, ratio: "1000/750", hidden: true, en: "The director at the desk, laptop open.", de: "Der Regisseur am Schreibtisch, Laptop aufgeschlagen." }
       ],
       en: {
         title: "Director of “Her Fields” — Conversations with Women in Agricultural Research",
