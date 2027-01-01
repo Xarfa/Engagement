@@ -85,6 +85,59 @@ window.SITE = {
 
   stories: [
     {
+      slug: "her-fields",
+      category: "Engagement",
+      date: "2026-12-18",
+      location: { en: "Nanjing", de: "Nanjing" },
+      coverVersion: "20270101a",
+      logos: {
+        card: { file: "logo-herfields.svg", alt: "Nanjing Agricultural University · Her Fields", w: 32, top: 7.9 },
+        hero: [
+          { file: "logo-herfields.svg", alt: "Nanjing Agricultural University · Her Fields", w: 100 }
+        ]
+      },
+      figures: [
+        { file: "fig-1.jpg", at: 1, ratio: "1000/563", en: "The cover of the finished episode: “Her Fields” over the campus skyline, with the host and Professor Cheng Yanfen.", de: "Das Cover der fertigen Folge: „Her Fields“ über der Skyline des Campus, mit dem Gastgeber und Professorin Cheng Yanfen." },
+        { file: "fig-2.jpg", at: 2, ratio: "854/480", en: "Professor Cheng Yanfen during the interview.", de: "Professorin Cheng Yanfen während des Interviews." },
+        { file: "fig-3.jpg", at: 3, ratio: "1000/562", en: "The meeting room before the shoot — tables, folders and water ready for the afternoon.", de: "Der Besprechungsraum vor dem Dreh — Tische, Mappen und Wasser für den Nachmittag bereit." },
+        { file: "fig-4.jpg", at: 4, ratio: "1000/750", en: "The crew at work during the shoot afternoon.", de: "Das Team bei der Arbeit am Nachmittag des Drehs." },
+        { file: "fig-5.jpg", at: 4, ratio: "1000/750", en: "Reviewing footage on a laptop between takes.", de: "Durchsicht des Materials auf dem Laptop zwischen den Aufnahmen." },
+        { file: "fig-6.jpg", at: 5, ratio: "1000/1334", en: "The edit on my own laptop: the timeline and the preview of the episode.", de: "Der Schnitt auf meinem eigenen Laptop: Timeline und Vorschau der Folge." },
+        { file: "fig-7.jpg", at: 5, ratio: "1000/750", en: "Watching a recorded answer back on the monitor — checking eye line and framing.", de: "Eine aufgezeichnete Antwort am Monitor ansehen — Blicklinie und Bildausschnitt prüfen." },
+        { file: "fig-8.jpg", at: 6, ratio: "1000/750", privacy: true, en: "The crew after the shoot — four of us, one camera and a tripod.", de: "Das Team nach dem Dreh — wir vier, eine Kamera und ein Stativ." },
+        { file: "fig-9.jpg", at: 6, ratio: "1000/750", en: "The director at the desk, laptop open.", de: "Der Regisseur am Schreibtisch, Laptop aufgeschlagen." }
+      ],
+      en: {
+        title: "Director of “Her Fields” — Conversations with Women in Agricultural Research",
+        cardTitle: "Director of\nHer Fields",
+        summary: "Directing a bilingual interview series from Nanjing Agricultural University’s International Office — from the question outline to a 4:55 episode with Professor Cheng Yanfen.",
+        body: [
+          "In late November 2026, partway through my four-week World Food Forum Youth Voices assignment, I approached Nanjing Agricultural University’s International Office and Information Center with an idea for a bilingual interview series to mark the International Year of the Woman Farmer. It became Her Fields (她·农·说) — Conversations with Women in Agricultural Research — and I was the director of the episode with Professor Cheng Yanfen.",
+          "Professor Cheng Yanfen works at Nanjing Agricultural University’s College of Animal Science and Technology. She has researched in the United Kingdom and the United States and now co-leads an international network across Asia and Africa, and one question runs through her work: can a result from a laboratory in Nanjing reach a small farm thousands of kilometres away? In 2018 she launched the Belt and Road Livestock Husbandry Technology and Innovation Alliance, a network built for researchers in developing countries.",
+          "On 8 December I finished the question outline; a week later came the final bilingual script of seven questions, opening with how she entered animal husbandry and international work, then the people who opened doors for her, the balance between research and international work, the alliance and its Myanmar partners, FAO’s support, and finally her advice for young women entering agricultural research. Consent, schedule and her prepared notes went between the professor and the International Office as the date of 18 December was set.",
+          "We recorded on 18 December at the International Office, in front of a wall of campus skyline. Two camera positions — a medium shot and a wide shot — and two clip-on microphones covered the room. As director I kept the recording to the clock, listened for the follow-up and marked passages to cut. The review notes were concrete: colour and sharpness, a few places where her eye line drifted away from the camera, and early answers where a whole sentence had not yet landed.",
+          "The edit compresses a long conversation into four minutes and fifty-five seconds. It opens cold with the farmers’ verdict in Myanmar — when they told her the bio-fermentation technique was useful, she said, it was the happiest moment of the work — and then returns to the start of her story in three chapters. Professor Cheng speaks in English; Chinese subtitles carry the meaning with a smaller English line beneath. Chapter cards and a name strip share one gold and deep blue-grey palette, and the picture is only lightly sharpened and denoised, with the sound normalised. Her pauses and her laughter stay as they were in the room.",
+          "Her Fields was made for the International Year of the Woman Farmer, and directing it meant carrying one episode from a proposal and a question outline through a shoot afternoon to subtitle timing and a final file. What I keep from it is the sentence Professor Cheng returns to at the close: every expert was once a beginner. A series cannot give anyone more hours in the day, but it can give a researcher the time and the context to explain her work in her own words."
+        ],
+        quote: { text: "Every expert was once a beginner. So start bravely, keep building up — you will certainly make your own contribution in agriculture.", by: "Professor Cheng Yanfen, in Her Fields" }
+      },
+      de: {
+        title: "Regisseur bei „Her Fields“ — Gespräche mit Frauen in der Agrarforschung",
+        cardTitle: "Regisseur bei\nHer Fields",
+        summary: "Regie für eine zweisprachige Interviewreihe des International Office der Nanjing Agricultural University — vom Fragenkatalog bis zur 4:55-Folge mit Professorin Cheng Yanfen.",
+        body: [
+          "Ende November 2026, mitten in meinem vierwöchigen Einsatz für die World Food Forum Youth Voices Kampagne, wandte ich mich an das International Office und das Information Center der Nanjing Agricultural University — mit der Idee einer zweisprachigen Interviewreihe zum Internationalen Jahr der Bäuerinnen. Daraus wurde Her Fields (她·农·说) — Conversations with Women in Agricultural Research — und ich führte Regie bei der Folge mit Professorin Cheng Yanfen.",
+          "Professorin Cheng Yanfen lehrt am College of Animal Science and Technology der Nanjing Agricultural University. Sie hat in Großbritannien und den USA geforscht und leitet heute mit anderen ein internationales Netzwerk über Asien und Afrika hinweg; eine Frage zieht sich durch ihre Arbeit: Kann ein Ergebnis aus einem Labor in Nanjing eine kleine Farm Tausende Kilometer entfernt erreichen? 2018 gründete sie die Belt and Road Livestock Husbandry Technology and Innovation Alliance, ein Netzwerk für Forschende in Entwicklungsländern.",
+          "Am 8. Dezember war die Fragenübersicht fertig; eine Woche später lag das endgültige zweisprachige Skript mit sieben Fragen vor. Es beginnt mit ihrem Weg in die Tierzucht und in die internationale Arbeit, folgt den Menschen, die ihr Türen geöffnet haben, dem Gleichgewicht zwischen Forschung und internationaler Arbeit, der Allianz und ihren Partnern in Myanmar, der Unterstützung durch die FAO — und schließt mit ihrem Rat an junge Frauen, die in die Agrarforschung kommen. Einwilligung, Termin und ihre vorbereiteten Antwortnotizen gingen zwischen der Professorin und dem International Office hin und her, während der 18. Dezember als Drehtermin feststand.",
+          "Gedreht wurde am 18. Dezember im International Office, vor einer Wand mit der Skyline des Campus. Zwei Kamerapositionen — Halbtotale und Totale — und zwei Ansteckmikrofone deckten den Raum ab. Als Regisseur hielt ich die Aufnahme im Zeitplan, hörte auf die Nachfragen und markierte die Stellen, die in den Schnitt sollten. Die Anmerkungen zur Durchsicht waren konkret: Farbe und Schärfe, einige Stellen, an denen ihr Blick von der Kamera abwich, und frühe Antworten, in denen ein ganzer Satz noch nicht saß.",
+          "Der Schnitt verdichtet ein langes Gespräch auf vier Minuten und fünfundfünfzig Sekunden. Er beginnt kalt mit dem Urteil der Bäuerinnen und Bauern in Myanmar — als sie ihr sagten, die Fermentierungstechnik sei sehr nützlich, sei das ihr glücklichster Moment gewesen — und kehrt dann in drei Kapiteln an den Anfang ihrer Geschichte zurück. Professorin Cheng spricht Englisch; chinesische Untertitel tragen den Sinn, eine kleinere englische Zeile läuft darunter mit. Kapitelkarten und Namensbalken teilen sich eine Palette aus Gold und tiefem Blaugrau, das Bild ist nur leicht geschärft und entrauscht, der Ton normalisiert. Ihre Pausen und ihr Lachen bleiben, wie sie im Raum waren.",
+          "Her Fields entstand zum Internationalen Jahr der Bäuerinnen, und Regie zu führen hieß, eine Folge von der Projektidee und dem Fragenkatalog über einen Drehnachmittag bis zum Untertitel-Timing und einer fertigen Datei zu tragen. Was mir bleibt, ist der Satz, mit dem Professorin Cheng schließt: Jeder Experte war einmal ein Anfänger. Eine Reihe kann niemandem mehr Stunden im Tag schenken, aber sie kann einer Forscherin die Zeit und den Kontext geben, ihre Arbeit in ihren eigenen Worten zu erklären."
+        ],
+        quote: { text: "Jeder Experte war einmal ein Anfänger. Fangt mutig an, baut weiter auf — und ihr werdet ganz sicher euren eigenen Beitrag zur Landwirtschaft leisten.", by: "Professorin Cheng Yanfen, in Her Fields" }
+      }
+    },
+
+    {
       slug: "wff-youth-voices",
       category: "Volunteer",
       date: "2026-11-16",
@@ -103,8 +156,8 @@ window.SITE = {
         { file: "fig-4.jpg", at: 5, ratio: "1400/989", privacy: true, center: true, en: "Certificate of Appreciation from UN Volunteers, dated 30 December 2026.", de: "Anerkennungsurkunde von UN Volunteers, datiert auf den 30. Dezember 2026." }
       ],
       en: {
-        title: "Online Volunteer for World Food Forum Youth Voices — International Year of the Woman Farmer",
-        cardTitle: "Online Volunteer for\nWORLD FOOD FORUM\nYouth Voices",
+        title: "Volunteer in World Food Forum Youth Voices — International Year of the Woman Farmer",
+        cardTitle: "Volunteer in\nWORLD FOOD FORUM\nYouth Voices",
         cardTitleMax: "13.2em",
         summary: "Coordinating Group 25’s four-week digital campaign for the International Year of the Woman Farmer — 12 active volunteers, 137 posts and a new university storytelling project.",
         body: [
@@ -117,8 +170,8 @@ window.SITE = {
         quote: { text: "A campaign post can attract attention, but interviews give people the time and context to explain their experiences more fully in their own words.", by: "What the assignment taught me" }
       },
       de: {
-        title: "Online-Freiwilliger für World Food Forum Youth Voices — Internationales Jahr der Bäuerinnen",
-        cardTitle: "Online-Freiwilliger für\nWORLD FOOD FORUM\nYouth Voices",
+        title: "Freiwilliger im World Food Forum Youth Voices — Internationales Jahr der Bäuerinnen",
+        cardTitle: "Freiwilliger im\nWORLD FOOD FORUM\nYouth Voices",
         cardTitleMax: "13.2em",
         summary: "Koordination der vierwöchigen digitalen Kampagne von Gruppe 25 für das Internationale Jahr der Bäuerinnen — 12 aktive Freiwillige, 137 Beiträge und ein neues universitäres Erzählprojekt.",
         body: [
@@ -522,7 +575,7 @@ window.SITE = {
         { file: "fig-9.jpg", at: 3, en: "Players and staff by the tunnel under the far stand.", de: "Spieler und Betreuer am Tunnel unter der Gegentribüne." }
       ],
       en: {
-        title: "Volunteer for Nanjing City Football Team",
+        title: "Volunteer in Nanjing City Football Team",
         summary: "Tifo hanging, venue cleaning and ticket checking at a China League One match on Wutaishan — and the second half I finally got to watch.",
         body: [
           "This was a match taking place on Wutai Mountain, where the Nanjing City Football Team played against the Guangzhou Leopard Football Team.",
@@ -531,7 +584,7 @@ window.SITE = {
         ]
       },
       de: {
-        title: "Freiwilliger bei Nanjing City",
+        title: "Freiwilliger in Nanjing City",
         summary: "Tifo-Aufhängen, Platzreinigung und Einlasskontrolle bei einem Spiel der China League One im Wutaishan-Stadion — und die zweite Halbzeit, die ich danach endlich sehen konnte.",
         body: [
           "Dies war ein Spiel im Wutaishan-Stadion, wo die Nanjing City Football Team gegen die Guangzhou Leopard Football Team spielte.",
