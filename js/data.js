@@ -91,7 +91,7 @@ window.SITE = {
       location: { en: "Nanjing", de: "Nanjing" },
       coverVersion: "20270101a",
       logos: {
-        card: { file: "logo-herfields.svg", alt: "Nanjing Agricultural University · Her Fields", w: 40, top: 11 },
+        card: { file: "logo-herfields.svg", alt: "Nanjing Agricultural University · Her Fields", w: 40, top: 10 },
         hero: [
           { file: "logo-herfields.svg", alt: "Nanjing Agricultural University · Her Fields", w: 100 }
         ]
